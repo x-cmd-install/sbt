@@ -14,11 +14,11 @@ x install sbt
 
 ## Code insight
 
-Total: **124,698** lines of code across **2440** files in the top 5 languages.
+Total: **124,702** lines of code across **2440** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 116,043 | 20,092 | 16,012 | 2279 |
+| Scala | 116,047 | 20,194 | 16,014 | 2279 |
 | Java | 4,448 | 862 | 759 | 148 |
 | Batch | 1,239 | 0 | 232 | 5 |
 | Json | 1,168 | 0 | 1 | 6 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.1` (2026-11-23)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 9
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 213 · **Merged PRs**: 4146 · **Open PRs**: 31 · **Closed issues**: 4466 · **Open issues**: 447 · **Commits**: 18561
+- **Releases**: 213 · **Merged PRs**: 4148 · **Open PRs**: 32 · **Closed issues**: 4467 · **Open issues**: 446 · **Commits**: 18563
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 66 | 5 | 26 | 7 | 93 |
-| last60d | 2026-09-29 | 9 | 184 | 6 | 70 | 11 | 221 |
-| 90d | 2026-08-30 | 13 | 271 | 10 | 115 | 15 | 338 |
-| last180d | 2026-06-01 | 30 | 517 | 14 | 214 | 36 | 562 |
-| 360d | 2025-12-03 | 49 | 1126 | 21 | 373 | 53 | 1173 |
-| last720d | 2024-12-08 | 75 | 1389 | 24 | 525 | 59 | 1675 |
+| 30d | 2026-10-30 | 3 | 62 | 7 | 24 | 7 | 73 |
+| last60d | 2026-09-30 | 9 | 185 | 8 | 68 | 11 | 196 |
+| 90d | 2026-08-31 | 13 | 268 | 11 | 115 | 13 | 328 |
+| last180d | 2026-06-02 | 29 | 518 | 15 | 214 | 36 | 558 |
+| 360d | 2025-12-04 | 49 | 1127 | 22 | 372 | 53 | 1158 |
+| last720d | 2024-12-09 | 75 | 1389 | 25 | 522 | 59 | 1676 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:42:48Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:21:18Z._
