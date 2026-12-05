@@ -1,3 +1,39 @@
+- repo: nix_stable_24_05
+  srcname: sbt
+  visiblename: sbt
+  version: 1.10.0
+  origversion: null
+  status: outdated
+  summary: A build tool for Scala, Java and more
+  maintainers:
+    - tim@nequissimus.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_24_11
+  srcname: sbt
+  visiblename: sbt
+  version: 1.10.2
+  origversion: null
+  status: outdated
+  summary: Build tool for Scala, Java and more
+  maintainers:
+    - tim@nequissimus.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: aosc
+  srcname: app-devel/sbt
+  binname: sbt
+  visiblename: sbt
+  version: 1.9.8
+  origversion: null
+  status: outdated
+  summary: An interactive build tool for Scala, Java, and more
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
 - repo: arch
   subrepo: extra
   srcname: sbt
@@ -25,61 +61,21 @@
   summary: A build tool for Scala, Java and more.
   licenses:
     - BSD
-- repo: scoop
-  subrepo: main
-  binname: sbt
-  visiblename: sbt
-  version: 2.1.2
-  origversion: null
-  status: newest
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_24_11
+- repo: debian_14
+  subrepo: forky/main
   srcname: sbt
+  binnames:
+    - sbt
+    - libsbt-scala3-java
   visiblename: sbt
-  version: 1.10.2
-  origversion: null
-  status: outdated
-  summary: Build tool for Scala, Java and more
-  maintainers:
-    - tim@nequissimus.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_24_05
-  srcname: sbt-with-scala-native
-  visiblename: sbt
-  version: 1.10.0
-  origversion: null
-  status: outdated
-  summary: A build tool for Scala, Java and more
-  maintainers:
-    - tim@nequissimus.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - BSD-3-Clause
-- repo: slackbuilds
-  srcname: development/sbt
-  visiblename: development/sbt
-  version: 1.11.4
-  origversion: null
+  version: 2.0.12
+  origversion: 2.0.12+ds-1
   status: outdated
   maintainers:
-    - julian@dotcore.co.il
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - juan.mendezr@proton.me
   categories:
-    - development
-- repo: aosc
-  srcname: app-devel/sbt
-  binname: sbt
-  visiblename: sbt
-  version: 1.9.8
-  origversion: null
-  status: outdated
-  summary: An interactive build tool for Scala, Java, and more
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
+    - java
 - repo: debian_unstable
   subrepo: sid/main
   srcname: sbt
@@ -122,18 +118,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-scala
-- repo: nix_stable_24_05
-  srcname: sbt
-  visiblename: sbt
-  version: 1.10.0
-  origversion: null
-  status: outdated
-  summary: A build tool for Scala, Java and more
-  maintainers:
-    - tim@nequissimus.com
-    - supra4keanu@hotmail.com
-  licenses:
-    - BSD-3-Clause
 - repo: freebsd
   srcname: devel/sbt
   binname: sbt
@@ -278,6 +262,18 @@
   summary: The interactive build tool
   licenses:
     - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: sbt-with-scala-native
+  visiblename: sbt
+  version: 1.10.0
+  origversion: null
+  status: outdated
+  summary: A build tool for Scala, Java and more
+  maintainers:
+    - tim@nequissimus.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - BSD-3-Clause
 - repo: nix_stable_24_11
   srcname: sbt-with-scala-native
   visiblename: sbt
@@ -371,6 +367,42 @@
     - supra4keanu@hotmail.com
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: sbt
+  visiblename: sbt
+  version: 2.1.0
+  origversion: null
+  status: outdated
+  summary: Build tool for Scala, Java and more
+  maintainers:
+    - agilesteel@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: sbt-with-scala-native
+  visiblename: sbt
+  version: 2.1.0
+  origversion: null
+  status: outdated
+  summary: Build tool for Scala, Java and more, with the Scala Native toolchain
+  maintainers:
+    - agilesteel@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: simpleBuildTool
+  visiblename: sbt
+  version: 2.1.0
+  origversion: null
+  status: outdated
+  summary: Build tool for Scala, Java and more
+  maintainers:
+    - agilesteel@gmail.com
+    - supra4keanu@hotmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: sbt
   visiblename: sbt
@@ -435,19 +467,6 @@
   visiblename: sbt
   version: 0.13.1
   origversion: 0.13.1-2.oe2003sp4
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp1
-  srcname: sbt
-  binnames:
-    - sbt
-  visiblename: sbt
-  version: 0.13.1
-  origversion: 0.13.1-2.oe2203sp1
   status: outdated
   summary: The simple build tool for Scala and Java projects
   licenses:
@@ -605,6 +624,18 @@
   categories:
     - Unspecified
 - repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.19.7
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: sbt
   visiblename: sbt
@@ -628,18 +659,6 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.19.7
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
 - repo: pacstall
   srcname: sbt-deb
   binname: sbt-deb
@@ -650,6 +669,21 @@
   summary: The interactive build tool for Scala and Java
   maintainers:
     - erikcghedlund@outlook.com
+- repo: raspbian_testing
+  subrepo: main
+  srcname: sbt
+  binnames:
+    - sbt
+    - libsbt-scala3-java
+  visiblename: sbt
+  version: 2.0.12
+  origversion: 2.0.12+ds-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - java
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: sbt
@@ -666,6 +700,25 @@
     - BSD
   categories:
     - Development/Java
+- repo: scoop
+  subrepo: main
+  binname: sbt
+  visiblename: sbt
+  version: 2.1.2
+  origversion: null
+  status: newest
+  licenses:
+    - BSD-3-Clause
+- repo: slackbuilds
+  srcname: development/sbt
+  visiblename: development/sbt
+  version: 1.11.4
+  origversion: null
+  status: outdated
+  maintainers:
+    - julian@dotcore.co.il
+  categories:
+    - development
 - repo: solus
   srcname: sbt
   binname: sbt
