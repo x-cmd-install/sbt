@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 13824000,
       "digest": "sha256:609a61ca434bfc5cab6f7c3d02adcecd9235ad76db84eeb04ae4e8634cd2d6b8",
-      "download_count": 1161,
+      "download_count": 1956,
       "created_at": "2026-11-30T05:53:20Z",
       "updated_at": "2026-11-30T05:53:22Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.msi"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:c321d5983f5ee1a92c50d747805b514d014ebb7eda2d678aac19513ab6dbd51c",
-      "download_count": 957,
+      "download_count": 1070,
       "created_at": "2026-11-30T05:53:22Z",
       "updated_at": "2026-11-30T05:53:22Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.msi.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:61e74186db60f1d5d438286cee6fc881112b1dec8f47b34185fd1ee0285bc549",
-      "download_count": 1385,
+      "download_count": 1541,
       "created_at": "2026-11-30T05:53:22Z",
       "updated_at": "2026-11-30T05:53:22Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.msi.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 45980521,
       "digest": "sha256:e6e647d04c8308507080993b0f41bed7e6a2964a3fc3482feeb52514930a8c64",
-      "download_count": 5848,
+      "download_count": 6510,
       "created_at": "2026-11-30T05:53:22Z",
       "updated_at": "2026-11-30T05:53:24Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:5d7a23ecbb77ae1111f9d79bd4f98288888277b9e6e45648ba7be3bc2fc0d2ea",
-      "download_count": 996,
+      "download_count": 1125,
       "created_at": "2026-11-30T05:53:24Z",
       "updated_at": "2026-11-30T05:53:24Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz.asc"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:d82ef4df222447c7556effcb37325f92d741c76ca550c408dcdef295bd601c97",
-      "download_count": 1907,
+      "download_count": 2154,
       "created_at": "2026-11-30T05:53:24Z",
       "updated_at": "2026-11-30T05:53:24Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 45900118,
       "digest": "sha256:ad8d44e40964bffe16712cc46c9c05abbddf7b4f2603a59da2a90ecb8bf93f60",
-      "download_count": 64558,
+      "download_count": 71994,
       "created_at": "2026-11-30T05:53:24Z",
       "updated_at": "2026-11-30T05:53:26Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:01f3b093b98aa10694b1962999c690821f219f6baf745c31bd6ebbdb77cc304a",
-      "download_count": 1560,
+      "download_count": 1774,
       "created_at": "2026-11-30T05:53:26Z",
       "updated_at": "2026-11-30T05:53:26Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:ecabbb29799afb8dfcf3f72c7b642c13198b321563da2c1f0ef5d9d201a473ca",
-      "download_count": 2281,
+      "download_count": 2576,
       "created_at": "2026-11-30T05:53:26Z",
       "updated_at": "2026-11-30T05:53:27Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip.sha256"
