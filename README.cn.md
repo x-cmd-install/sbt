@@ -14,11 +14,11 @@ x install sbt
 
 ## 代码洞察
 
-合计: **126,691** 行代码（覆盖前 5 种语言、共 **2469** 个文件）。
+合计: **126,802** 行代码（覆盖前 5 种语言、共 **2471** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Scala | 117,229 | 20,281 | 16,128 | 2291 |
+| Scala | 117,340 | 20,286 | 16,134 | 2293 |
 | Java | 4,448 | 862 | 759 | 148 |
 | Sh | 1,406 | 212 | 117 | 19 |
 | Batch | 1,250 | 0 | 234 | 5 |
@@ -42,42 +42,42 @@ x install sbt
 
 ## 发布
 
-- **最新版本**: `v1.13.2` (2026-12-07)
-- **最近提交**: 2026-12-11
+- **最新版本**: `v2.1.3` (2026-12-14)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 4,962 · **Fork**: 1,055 · **开放 issue**: 4,930 · **贡献者**: 466
+- **Star**: 4,962 · **Fork**: 1,055 · **开放 issue**: 4,932 · **贡献者**: 466
 
 ## 累计统计
 
-- **发布数**: 215 · **已合并 PR**: 4178 · **开放 PR**: 32 · **已关闭 issue**: 4480 · **开放 issue**: 450 · **提交数**: 18600
+- **发布数**: 216 · **已合并 PR**: 4186 · **开放 PR**: 45 · **已关闭 issue**: 4487 · **开放 issue**: 445 · **提交数**: 18608
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 72 | 6 | 29 | 9 | 83 |
-| last60d | 2026-10-14 | 9 | 179 | 8 | 68 | 14 | 189 |
-| 90d | 2026-09-14 | 14 | 261 | 10 | 107 | 17 | 311 |
-| last180d | 2026-06-16 | 27 | 518 | 15 | 212 | 38 | 587 |
-| 360d | 2025-12-18 | 51 | 1141 | 22 | 380 | 57 | 1178 |
-| last720d | 2024-12-23 | 76 | 1403 | 25 | 523 | 61 | 1671 |
+| 30d | 2026-11-15 | 5 | 80 | 19 | 34 | 6 | 94 |
+| last60d | 2026-10-16 | 10 | 181 | 21 | 72 | 11 | 200 |
+| 90d | 2026-09-16 | 14 | 263 | 23 | 109 | 14 | 322 |
+| last180d | 2026-06-18 | 28 | 524 | 27 | 213 | 34 | 598 |
+| 360d | 2025-12-20 | 52 | 1147 | 35 | 387 | 52 | 1189 |
+| last720d | 2024-12-25 | 76 | 1411 | 38 | 528 | 56 | 1676 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [sbt-2.1.2.msi](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.msi) | 13.2 MiB | `other` |
-| [sbt-2.1.2.msi.asc](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.msi.asc) | 833 B | `other` |
-| [sbt-2.1.2.msi.sha256](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.msi.sha256) | 80 B | `other` |
-| [sbt-2.1.2.tgz](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz) | 43.9 MiB | `native/unknown` |
-| [sbt-2.1.2.tgz.asc](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz.asc) | 833 B | `other` |
-| [sbt-2.1.2.tgz.sha256](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.tgz.sha256) | 80 B | `other` |
-| [sbt-2.1.2.zip](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip) | 43.8 MiB | `other` |
-| [sbt-2.1.2.zip.asc](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip.asc) | 833 B | `other` |
-| [sbt-2.1.2.zip.sha256](https://github.com/sbt/sbt/releases/download/v2.1.2/sbt-2.1.2.zip.sha256) | 80 B | `other` |
+| [sbt-2.1.3.msi](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi) | 13.2 MiB | `other` |
+| [sbt-2.1.3.msi.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi.asc) | 833 B | `other` |
+| [sbt-2.1.3.msi.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi.sha256) | 80 B | `other` |
+| [sbt-2.1.3.tgz](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz) | 43.9 MiB | `native/unknown` |
+| [sbt-2.1.3.tgz.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz.asc) | 833 B | `other` |
+| [sbt-2.1.3.tgz.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz.sha256) | 80 B | `other` |
+| [sbt-2.1.3.zip](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip) | 43.8 MiB | `other` |
+| [sbt-2.1.3.zip.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.asc) | 833 B | `other` |
+| [sbt-2.1.3.zip.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.sha256) | 80 B | `other` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ sbt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:30:37Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:03:11Z._
