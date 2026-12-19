@@ -1,15 +1,3 @@
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.13.8
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
 - repo: aosc
   srcname: app-devel/sbt
   binname: sbt
@@ -22,6 +10,21 @@
     - fallback-mnt-aosc@repology
   categories:
     - devel
+- repo: kali_rolling
+  subrepo: main
+  srcname: sbt
+  binnames:
+    - sbt
+    - libsbt-scala3-java
+  visiblename: sbt
+  version: 2.0.12
+  origversion: 2.0.12+ds-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - java
 - repo: arch
   subrepo: extra
   srcname: sbt
@@ -29,7 +32,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: 1:2.1.2-1
-  status: newest
+  status: outdated
   summary: The interactive build tool
   licenses:
     - Apache-2.0
@@ -38,8 +41,17 @@
   visiblename: sbt
   version: 2.1.2
   origversion: null
-  status: newest
+  status: outdated
   summary: The interactive build tool
+- repo: chromebrew
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.15
+  origversion: null
+  status: outdated
+  summary: A build tool for Scala, Java and more.
+  licenses:
+    - BSD
 - repo: debian_14
   subrepo: forky/main
   srcname: sbt
@@ -103,7 +115,7 @@
   visiblename: devel/sbt
   version: 2.1.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Build tool for Scala projects
   maintainers:
     - ale@freebsd.org
@@ -138,25 +150,10 @@
 - repo: homebrew
   srcname: sbt
   visiblename: sbt
-  version: 2.1.2
+  version: 2.1.3
   origversion: null
   status: newest
   summary: Build tool for Scala projects
-- repo: kali_rolling
-  subrepo: main
-  srcname: sbt
-  binnames:
-    - sbt
-    - libsbt-scala3-java
-  visiblename: sbt
-  version: 2.0.12
-  origversion: 2.0.12+ds-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - juan.mendezr@proton.me
-  categories:
-    - java
 - repo: liguros_stable
   srcname: dev-java/sbt-bin
   visiblename: dev-java/sbt-bin
@@ -170,6 +167,17 @@
     - BSD
   categories:
     - dev-java
+- repo: openeuler_20_03_lts_sp4
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.1
+  origversion: 0.13.1-2.oe2003sp4
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD
+  categories:
+    - Unspecified
 - repo: liguros_stable
   srcname: dev-java/sbt
   visiblename: dev-java/sbt
@@ -228,8 +236,8 @@
   srcname: sbt
   binname: sbt
   visiblename: sbt
-  version: 2.0.12
-  origversion: 1:2.0.12-1
+  version: 2.1.2
+  origversion: 1:2.1.2-1
   status: outdated
   summary: The interactive build tool
   licenses:
@@ -241,7 +249,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: 1:2.1.2-1
-  status: newest
+  status: outdated
   summary: The interactive build tool
   licenses:
     - Apache-2.0
@@ -252,7 +260,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: 1:2.1.2-1
-  status: newest
+  status: outdated
   summary: The interactive build tool
   licenses:
     - Apache-2.0
@@ -374,18 +382,6 @@
     - supra4keanu@hotmail.com
   licenses:
     - BSD-3-Clause
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.16.1
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
 - repo: nix_stable_26_05
   srcname: simpleBuildTool
   visiblename: sbt
@@ -438,7 +434,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Build tool for Scala, Java and more
   maintainers:
     - agilesteel@gmail.com
@@ -450,7 +446,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Build tool for Scala, Java and more, with the Scala Native toolchain
   maintainers:
     - agilesteel@gmail.com
@@ -462,7 +458,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Build tool for Scala, Java and more
   maintainers:
     - agilesteel@gmail.com
@@ -486,17 +482,6 @@
   visiblename: sbt
   version: 0.13.1
   origversion: 0.13.1-2.oe1
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-- repo: openeuler_20_03_lts_sp4
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.1
-  origversion: 0.13.1-2.oe2003sp4
   status: outdated
   summary: The simple build tool for Scala and Java projects
   licenses:
@@ -527,6 +512,142 @@
   summary: The simple build tool for Scala and Java projects
   licenses:
     - BSD
+  categories:
+    - Unspecified
+- repo: openeuler_24_03_lts
+  srcname: sbt
+  binnames:
+    - sbt
+  visiblename: sbt
+  version: 0.13.1
+  origversion: 0.13.1-5.oe2403
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - MIT and Apache-2.0
+  categories:
+    - Unspecified
+- repo: openeuler_24_03_lts_sp1
+  srcname: sbt
+  binnames:
+    - sbt
+  visiblename: sbt
+  version: 0.13.1
+  origversion: 0.13.1-6.oe2403sp1
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - MIT and Apache-2.0
+  categories:
+    - Unspecified
+- repo: openeuler_24_09
+  srcname: sbt
+  binnames:
+    - sbt
+  visiblename: sbt
+  version: 0.13.1
+  origversion: 0.13.1-6.oe2409
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - MIT and Apache-2.0
+  categories:
+    - Unspecified
+- repo: openeuler_25_03
+  srcname: sbt
+  binnames:
+    - sbt
+  visiblename: sbt
+  version: 0.13.1
+  origversion: 0.13.1-6.oe2503
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - MIT and Apache-2.0
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.7.8
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.13.8
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.16.1
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.19.7
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.24.4
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.27.4
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
+  srcname: sbt
+  visiblename: sbt
+  version: 0.13.18
+  origversion: 0.13.18-150200.4.24.4
+  status: outdated
+  summary: The simple build tool for Scala and Java projects
+  licenses:
+    - BSD-3-Clause
   categories:
     - Unspecified
 - repo: opensuse_leap_15_6
@@ -598,7 +719,7 @@
   subrepo: main
   binname: sbt
   visiblename: sbt
-  version: 2.1.2
+  version: 2.1.3
   origversion: null
   status: newest
   licenses:
@@ -640,7 +761,7 @@
 - repo: t2
   srcname: sbt
   visiblename: sbt
-  version: 2.1.2
+  version: 2.1.3
   origversion: null
   status: newest
   summary: A simple build tool
@@ -683,128 +804,7 @@
   visiblename: sbt
   version: 2.1.2
   origversion: null
-  status: newest
+  status: outdated
   summary: open-source build software for Scala and Java projects
   licenses:
     - Apache License 2.0
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.19.7
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.24.4
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: chromebrew
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.15
-  origversion: null
-  status: outdated
-  summary: A build tool for Scala, Java and more.
-  licenses:
-    - BSD
-- repo: openeuler_24_03_lts
-  srcname: sbt
-  binnames:
-    - sbt
-  visiblename: sbt
-  version: 0.13.1
-  origversion: 0.13.1-5.oe2403
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.27.4
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.24.4
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: openeuler_24_03_lts_sp1
-  srcname: sbt
-  binnames:
-    - sbt
-  visiblename: sbt
-  version: 0.13.1
-  origversion: 0.13.1-6.oe2403sp1
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
-- repo: openeuler_24_09
-  srcname: sbt
-  binnames:
-    - sbt
-  visiblename: sbt
-  version: 0.13.1
-  origversion: 0.13.1-6.oe2409
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
-- repo: openeuler_25_03
-  srcname: sbt
-  binnames:
-    - sbt
-  visiblename: sbt
-  version: 0.13.1
-  origversion: 0.13.1-6.oe2503
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - MIT and Apache-2.0
-  categories:
-    - Unspecified
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: sbt
-  visiblename: sbt
-  version: 0.13.18
-  origversion: 0.13.18-150200.4.7.8
-  status: outdated
-  summary: The simple build tool for Scala and Java projects
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
