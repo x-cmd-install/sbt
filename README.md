@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 216 · **Merged PRs**: 4189 · **Open PRs**: 41 · **Closed issues**: 4492 · **Open issues**: 446 · **Commits**: 18611
+- **Releases**: 216 · **Merged PRs**: 4189 · **Open PRs**: 43 · **Closed issues**: 4492 · **Open issues**: 446 · **Commits**: 18611
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 4 | 68 | 15 | 31 | 8 | 99 |
-| last60d | 2026-10-19 | 9 | 175 | 16 | 75 | 12 | 205 |
-| 90d | 2026-09-19 | 14 | 257 | 19 | 109 | 16 | 327 |
-| last180d | 2026-06-21 | 28 | 520 | 23 | 215 | 36 | 603 |
-| 360d | 2025-12-23 | 51 | 1150 | 31 | 391 | 54 | 1194 |
-| last720d | 2024-12-28 | 76 | 1413 | 34 | 530 | 58 | 1674 |
+| 30d | 2026-11-19 | 4 | 64 | 17 | 30 | 8 | 99 |
+| last60d | 2026-10-20 | 9 | 172 | 18 | 70 | 12 | 205 |
+| 90d | 2026-09-20 | 14 | 254 | 20 | 109 | 16 | 327 |
+| last180d | 2026-06-22 | 27 | 518 | 25 | 214 | 36 | 603 |
+| 360d | 2025-12-24 | 51 | 1150 | 33 | 391 | 54 | 1194 |
+| last720d | 2024-12-29 | 76 | 1412 | 36 | 530 | 58 | 1672 |
 
 ## Release assets
 
@@ -79,6 +79,19 @@ Lowest-scoring checks:
 | [sbt-2.1.3.zip.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.asc) | 833 B | `other` |
 | [sbt-2.1.3.zip.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.sha256) | 80 B | `other` |
 
+## Distribution status
+
+Reported by **67** distros on [repology.org](https://repology.org/project/sbt). **3** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.0.12` | ⚠️ outdated |
+| Debian 14 | `2.0.12` | ⚠️ outdated |
+| Arch | `2.1.2` | ⚠️ outdated |
+| Homebrew | `2.1.3` | ✅ latest |
+| Nix unstable | `2.1.2` | ⚠️ outdated |
+| Void | `1.6.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sbt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +101,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:51:40Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:31:12Z._
