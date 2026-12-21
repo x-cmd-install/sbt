@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 13824000,
       "digest": "sha256:5cbb1a46eb54866b20e70310b054a6ab37a235dec2d6f56af0dfbf958f3fd4c1",
-      "download_count": 2425,
+      "download_count": 2636,
       "created_at": "2026-12-14T07:44:35Z",
       "updated_at": "2026-12-14T07:44:38Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:864fe2dbbc1bd1e40f4e9724dc2b1f068d3cea5ce004786bbedb519e8f026d0e",
-      "download_count": 716,
+      "download_count": 845,
       "created_at": "2026-12-14T07:44:38Z",
       "updated_at": "2026-12-14T07:44:38Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:fa79fa5196e699cc8bbb99f26d7363b4ac00efa96da2780162a6184aacdbacf4",
-      "download_count": 1066,
+      "download_count": 1268,
       "created_at": "2026-12-14T07:44:38Z",
       "updated_at": "2026-12-14T07:44:39Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 45980613,
       "digest": "sha256:92ecf411faa20f338d2a51008abf02af699f1f3d179ff834493f256c9b079e55",
-      "download_count": 18717,
+      "download_count": 21375,
       "created_at": "2026-12-14T07:44:39Z",
       "updated_at": "2026-12-14T07:44:43Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:8b3a31981cfe5f071d98f1b71afeb0877441fefb0af6f59bfe90588b052dab2b",
-      "download_count": 14573,
+      "download_count": 16855,
       "created_at": "2026-12-14T07:44:43Z",
       "updated_at": "2026-12-14T07:44:43Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz.asc"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:d1a39a1e02369d6dd850fc6f6cc20b989d8217b45fb8081c239307579539a35a",
-      "download_count": 1481,
+      "download_count": 1733,
       "created_at": "2026-12-14T07:44:43Z",
       "updated_at": "2026-12-14T07:44:44Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 45900357,
       "digest": "sha256:6d58307d5724b26f802a834cbb3728709014d19aa7c6d5b2563316000e6548bf",
-      "download_count": 41293,
+      "download_count": 45330,
       "created_at": "2026-12-14T07:44:44Z",
       "updated_at": "2026-12-14T07:44:48Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:27534f8fa160353f93426a1ae0e4e7fd0f5e57f1fde80285b12e99263fcf544a",
-      "download_count": 769,
+      "download_count": 902,
       "created_at": "2026-12-14T07:44:48Z",
       "updated_at": "2026-12-14T07:44:48Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:6451dd4225e885ac6fb9e5b96d439fa435ce1a0dc19705d26c44f062e18bb019",
-      "download_count": 1736,
+      "download_count": 1932,
       "created_at": "2026-12-14T07:44:48Z",
       "updated_at": "2026-12-14T07:44:49Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.sha256"
