@@ -14,11 +14,11 @@ x install sbt
 
 ## Code insight
 
-Total: **126,924** lines of code across **2471** files in the top 5 languages.
+Total: **126,976** lines of code across **2472** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 117,462 | 20,282 | 16,143 | 2293 |
+| Scala | 117,514 | 20,289 | 16,146 | 2294 |
 | Java | 4,448 | 862 | 759 | 148 |
 | Sh | 1,406 | 212 | 117 | 19 |
 | Batch | 1,250 | 0 | 234 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.3` (2026-12-14)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 4,962 · **Forks**: 1,053 · **Open issues**: 4,938 · **Contributors**: 467
+- **Stars**: 4,961 · **Forks**: 1,053 · **Open issues**: 4,938 · **Contributors**: 467
 
 ## Totals (cumulative)
 
-- **Releases**: 216 · **Merged PRs**: 4191 · **Open PRs**: 41 · **Closed issues**: 4492 · **Open issues**: 446 · **Commits**: 18613
+- **Releases**: 216 · **Merged PRs**: 4193 · **Open PRs**: 40 · **Closed issues**: 4495 · **Open issues**: 443 · **Commits**: 18615
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 64 | 15 | 30 | 8 | 68 |
-| last60d | 2026-10-21 | 9 | 166 | 16 | 63 | 12 | 169 |
-| 90d | 2026-09-21 | 14 | 250 | 18 | 107 | 16 | 295 |
-| last180d | 2026-06-23 | 27 | 517 | 23 | 213 | 35 | 587 |
-| 360d | 2025-12-25 | 51 | 1150 | 31 | 391 | 54 | 1190 |
-| last720d | 2024-12-30 | 76 | 1413 | 34 | 529 | 58 | 1672 |
+| 30d | 2026-11-21 | 4 | 64 | 14 | 30 | 8 | 70 |
+| last60d | 2026-10-22 | 9 | 165 | 15 | 62 | 12 | 171 |
+| 90d | 2026-09-22 | 13 | 249 | 17 | 103 | 16 | 297 |
+| last180d | 2026-06-24 | 27 | 516 | 22 | 212 | 33 | 589 |
+| 360d | 2025-12-26 | 51 | 1152 | 30 | 393 | 52 | 1192 |
+| last720d | 2024-12-31 | 76 | 1414 | 33 | 530 | 56 | 1670 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:24:55Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:06:29Z._
