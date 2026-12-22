@@ -42,42 +42,42 @@ x install sbt
 
 ## 发布
 
-- **最新版本**: `v2.1.3` (2026-12-14)
+- **最新版本**: `v2.1.4` (2026-12-21)
 - **最近提交**: 2026-12-21
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 4,961 · **Fork**: 1,053 · **开放 issue**: 4,938 · **贡献者**: 467
+- **Star**: 4,961 · **Fork**: 1,052 · **开放 issue**: 4,941 · **贡献者**: 467
 
 ## 累计统计
 
-- **发布数**: 216 · **已合并 PR**: 4193 · **开放 PR**: 40 · **已关闭 issue**: 4495 · **开放 issue**: 443 · **提交数**: 18615
+- **发布数**: 217 · **已合并 PR**: 4195 · **开放 PR**: 41 · **已关闭 issue**: 4495 · **开放 issue**: 446 · **提交数**: 18617
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 64 | 14 | 30 | 8 | 70 |
-| last60d | 2026-10-22 | 9 | 165 | 15 | 62 | 12 | 171 |
-| 90d | 2026-09-22 | 13 | 249 | 17 | 103 | 16 | 297 |
-| last180d | 2026-06-24 | 27 | 516 | 22 | 212 | 33 | 589 |
-| 360d | 2025-12-26 | 51 | 1152 | 30 | 393 | 52 | 1192 |
-| last720d | 2024-12-31 | 76 | 1414 | 33 | 530 | 56 | 1670 |
+| 30d | 2026-11-22 | 5 | 66 | 15 | 30 | 11 | 74 |
+| last60d | 2026-10-23 | 10 | 160 | 16 | 60 | 15 | 175 |
+| 90d | 2026-09-23 | 14 | 251 | 18 | 103 | 19 | 301 |
+| last180d | 2026-06-25 | 28 | 517 | 23 | 210 | 36 | 593 |
+| 360d | 2025-12-27 | 52 | 1153 | 31 | 393 | 55 | 1196 |
+| last720d | 2025-01-01 | 77 | 1405 | 34 | 530 | 59 | 1669 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [sbt-2.1.3.msi](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi) | 13.2 MiB | `other` |
-| [sbt-2.1.3.msi.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi.asc) | 833 B | `other` |
-| [sbt-2.1.3.msi.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi.sha256) | 80 B | `other` |
-| [sbt-2.1.3.tgz](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz) | 43.9 MiB | `native/unknown` |
-| [sbt-2.1.3.tgz.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz.asc) | 833 B | `other` |
-| [sbt-2.1.3.tgz.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.tgz.sha256) | 80 B | `other` |
-| [sbt-2.1.3.zip](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip) | 43.8 MiB | `other` |
-| [sbt-2.1.3.zip.asc](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.asc) | 833 B | `other` |
-| [sbt-2.1.3.zip.sha256](https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.zip.sha256) | 80 B | `other` |
+| [sbt-2.1.4.msi](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi) | 13.2 MiB | `other` |
+| [sbt-2.1.4.msi.asc](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi.asc) | 833 B | `other` |
+| [sbt-2.1.4.msi.sha256](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi.sha256) | 80 B | `other` |
+| [sbt-2.1.4.tgz](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz) | 43.8 MiB | `native/unknown` |
+| [sbt-2.1.4.tgz.asc](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz.asc) | 833 B | `other` |
+| [sbt-2.1.4.tgz.sha256](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz.sha256) | 80 B | `other` |
+| [sbt-2.1.4.zip](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.zip) | 43.8 MiB | `other` |
+| [sbt-2.1.4.zip.asc](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.zip.asc) | 833 B | `other` |
+| [sbt-2.1.4.zip.sha256](https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.zip.sha256) | 80 B | `other` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ sbt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:06:30Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:23:53Z._
