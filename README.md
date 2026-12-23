@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,961 · **Forks**: 1,052 · **Open issues**: 4,941 · **Contributors**: 467
+- **Stars**: 4,961 · **Forks**: 1,053 · **Open issues**: 4,942 · **Contributors**: 467
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 4195 · **Open PRs**: 41 · **Closed issues**: 4495 · **Open issues**: 446 · **Commits**: 18617
+- **Releases**: 217 · **Merged PRs**: 4195 · **Open PRs**: 42 · **Closed issues**: 4495 · **Open issues**: 447 · **Commits**: 18617
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 5 | 66 | 15 | 30 | 11 | 74 |
-| last60d | 2026-10-23 | 10 | 160 | 16 | 60 | 15 | 175 |
-| 90d | 2026-09-23 | 14 | 251 | 18 | 103 | 19 | 301 |
-| last180d | 2026-06-25 | 28 | 517 | 23 | 210 | 36 | 593 |
-| 360d | 2025-12-27 | 52 | 1153 | 31 | 393 | 55 | 1196 |
-| last720d | 2025-01-01 | 77 | 1405 | 34 | 530 | 59 | 1669 |
+| 30d | 2026-11-23 | 5 | 58 | 16 | 27 | 11 | 74 |
+| last60d | 2026-10-24 | 10 | 154 | 17 | 60 | 16 | 175 |
+| 90d | 2026-09-24 | 14 | 248 | 18 | 101 | 20 | 301 |
+| last180d | 2026-06-26 | 28 | 515 | 24 | 208 | 37 | 593 |
+| 360d | 2025-12-28 | 52 | 1153 | 32 | 392 | 56 | 1196 |
+| last720d | 2025-01-02 | 77 | 1400 | 35 | 530 | 60 | 1648 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:52Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:24:33Z._
