@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.1.4` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-24
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 4,961 · **Forks**: 1,053 · **Open issues**: 4,942 · **Contributors**: 467
+- **Stars**: 4,961 · **Forks**: 1,054 · **Open issues**: 4,947 · **Contributors**: 467
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 4195 · **Open PRs**: 42 · **Closed issues**: 4495 · **Open issues**: 447 · **Commits**: 18617
+- **Releases**: 217 · **Merged PRs**: 4198 · **Open PRs**: 43 · **Closed issues**: 4495 · **Open issues**: 452 · **Commits**: 18621
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 5 | 58 | 16 | 27 | 11 | 74 |
-| last60d | 2026-10-24 | 10 | 154 | 17 | 60 | 16 | 175 |
-| 90d | 2026-09-24 | 14 | 248 | 18 | 101 | 20 | 301 |
-| last180d | 2026-06-26 | 28 | 515 | 24 | 208 | 37 | 593 |
-| 360d | 2025-12-28 | 52 | 1153 | 32 | 392 | 56 | 1196 |
-| last720d | 2025-01-02 | 77 | 1400 | 35 | 530 | 60 | 1648 |
+| 30d | 2026-11-24 | 4 | 60 | 17 | 26 | 16 | 78 |
+| last60d | 2026-10-25 | 10 | 153 | 18 | 57 | 20 | 179 |
+| 90d | 2026-09-25 | 14 | 248 | 19 | 98 | 24 | 305 |
+| last180d | 2026-06-27 | 28 | 510 | 25 | 208 | 42 | 597 |
+| 360d | 2025-12-29 | 52 | 1156 | 33 | 392 | 61 | 1200 |
+| last720d | 2025-01-03 | 77 | 1402 | 36 | 530 | 65 | 1642 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:24:33Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:29:37Z._
