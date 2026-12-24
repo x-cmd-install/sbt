@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 13824000,
       "digest": "sha256:43ed4bf687ab8efc31d885df893c8e57c1599691e45a2d4d76cd4b8cb6a5fb91",
-      "download_count": 1432,
+      "download_count": 1773,
       "created_at": "2026-12-21T08:04:30Z",
       "updated_at": "2026-12-21T08:04:38Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:6e781de0620d79e41127e4723801f7b4c7399c853dd4c66676550515f579fb0d",
-      "download_count": 235,
+      "download_count": 374,
       "created_at": "2026-12-21T08:04:38Z",
       "updated_at": "2026-12-21T08:04:39Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:179797d4fae6ac811afdb683457371bfff7daea3ca844c20256aef928020f65e",
-      "download_count": 339,
+      "download_count": 532,
       "created_at": "2026-12-21T08:04:39Z",
       "updated_at": "2026-12-21T08:04:40Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 45978060,
       "digest": "sha256:1b767fcb1627d05eb1ede04f2287b182ba053d17f1b4f768e14c8cc0e2d85405",
-      "download_count": 1831,
+      "download_count": 2626,
       "created_at": "2026-12-21T08:04:40Z",
       "updated_at": "2026-12-21T08:04:47Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:9125f0993279e69b90de0a88fe9749e77660d9cd6eaa56a2bd1e58d497f50b7c",
-      "download_count": 541,
+      "download_count": 714,
       "created_at": "2026-12-21T08:04:47Z",
       "updated_at": "2026-12-21T08:04:49Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz.asc"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:2a838e6b9559fe596776bb72bf42d550664e746f7816d2634578a999c30c13fc",
-      "download_count": 450,
+      "download_count": 712,
       "created_at": "2026-12-21T08:04:49Z",
       "updated_at": "2026-12-21T08:04:50Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.tgz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 45901638,
       "digest": "sha256:079309e19a05655d17812353d7e813adb4a8aa2d99f3a2ceb5666830389afd90",
-      "download_count": 16769,
+      "download_count": 23855,
       "created_at": "2026-12-21T08:04:50Z",
       "updated_at": "2026-12-21T08:04:59Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:3ac33e05bf0dcc4c4ee61f1612739dd0c241031f892550de5a9eace15ee0d24f",
-      "download_count": 228,
+      "download_count": 371,
       "created_at": "2026-12-21T08:04:59Z",
       "updated_at": "2026-12-21T08:05:00Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.zip.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 80,
       "digest": "sha256:148a161f1a940a0264dada1d3a56ff674e6ae5bdba11fa0286766b1cdf7b416d",
-      "download_count": 604,
+      "download_count": 920,
       "created_at": "2026-12-21T08:05:00Z",
       "updated_at": "2026-12-21T08:05:01Z",
       "browser_download_url": "https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.zip.sha256"
