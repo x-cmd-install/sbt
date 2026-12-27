@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 53 | 17 | 21 | 16 | 78 |
-| last60d | 2026-10-27 | 10 | 137 | 18 | 54 | 20 | 179 |
-| 90d | 2026-09-27 | 14 | 241 | 19 | 96 | 24 | 305 |
-| last180d | 2026-06-29 | 28 | 506 | 25 | 208 | 41 | 597 |
-| 360d | 2025-12-31 | 52 | 1156 | 33 | 392 | 61 | 1200 |
-| last720d | 2025-01-05 | 77 | 1401 | 36 | 530 | 65 | 1638 |
+| 30d | 2026-11-27 | 4 | 50 | 17 | 18 | 16 | 58 |
+| last60d | 2026-10-28 | 10 | 128 | 18 | 52 | 20 | 151 |
+| 90d | 2026-09-28 | 14 | 238 | 19 | 94 | 23 | 270 |
+| last180d | 2026-06-30 | 27 | 506 | 25 | 206 | 41 | 591 |
+| 360d | 2026-01-01 | 52 | 1156 | 33 | 392 | 61 | 1186 |
+| last720d | 2025-01-06 | 77 | 1401 | 36 | 530 | 65 | 1635 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:20:39Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:09:20Z._
