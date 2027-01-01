@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 217 · **Merged PRs**: 4201 · **Open PRs**: 48 · **Closed issues**: 4495 · **Open issues**: 456 · **Commits**: 18624
+- **Releases**: 217 · **Merged PRs**: 4201 · **Open PRs**: 49 · **Closed issues**: 4495 · **Open issues**: 456 · **Commits**: 18624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 43 | 21 | 16 | 18 | 62 |
-| last60d | 2026-11-01 | 7 | 113 | 23 | 45 | 24 | 155 |
-| 90d | 2026-10-02 | 13 | 228 | 24 | 88 | 27 | 274 |
-| last180d | 2026-07-04 | 27 | 506 | 30 | 205 | 44 | 595 |
-| 360d | 2026-01-05 | 52 | 1154 | 38 | 390 | 65 | 1190 |
-| last720d | 2025-01-10 | 77 | 1404 | 41 | 527 | 69 | 1638 |
+| 30d | 2026-12-02 | 3 | 39 | 22 | 13 | 18 | 62 |
+| last60d | 2026-11-02 | 7 | 112 | 24 | 45 | 24 | 155 |
+| 90d | 2026-10-03 | 12 | 227 | 25 | 87 | 27 | 274 |
+| last180d | 2026-07-05 | 27 | 505 | 31 | 205 | 44 | 595 |
+| 360d | 2026-01-06 | 50 | 1153 | 39 | 387 | 65 | 1190 |
+| last720d | 2025-01-11 | 77 | 1403 | 42 | 527 | 69 | 1638 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for sbt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:58:25Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:22:42Z._
